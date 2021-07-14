@@ -1,5 +1,3 @@
-# MVP Features
-
 ## Portfolio / Winnings (Current Balance)
 * Description
 * This will be a full CRUD Feature
