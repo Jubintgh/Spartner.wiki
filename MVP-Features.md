@@ -1,16 +1,18 @@
 ## Browse and search other users by location and ‘looking for’
-* Placeholder Text
-* This is a GET route
+* Be able to like or dislike other fighters
+* Fighters and coaches show location (ie Portland, Oregon)
+* Shows the preference what the fighter is looking for (coaches or sparring / fighting partner)
+
 
 ## Match percentages based on question answers
-* Placeholder Text
+* Able to match with users that “liked” each other
+* Display percentage on profile of compatibility based on how many answers are the in common
+* Filters profiles based on compatibility and preferences
 * From what I understand this is a filter based on answers from users
-* This is a GET route
+
 
 ## Personality questions
-* Placeholder Text
-* This is a POST route
+* Questionnaire that stores information based on preferences and user info
+* These answers will display on the user’s profile
+* Users are able to edit / update their answers
 
-## Matching and Matches
-* Placeholder Text
-* Not sure what this route would be
