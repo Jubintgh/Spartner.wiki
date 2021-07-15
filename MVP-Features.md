@@ -1,13 +1,16 @@
-## Portfolio / Winnings (Current Balance)
-* Placeholder Text
-* This will be a full CRUD Feature
-* The home page displays winnings that users of the app have won as an array (ie Username has won 500c!)
-
-## Sports Teams / Games Odds and Details
+## Browse and search other users by location and ‘looking for’
 * Placeholder Text
 * This is a GET route
 
-## Betting (Win, Lose)
+## Match percentages based on question answers
 * Placeholder Text
-* Will grant or remove currency according to the odds / whatever is bet after the match ends
+* From what I understand this is a filter based on answers from users
+* This is a GET route
+
+## Personality questions
+* Placeholder Text
 * This is a POST route
+
+## Matching and Matches
+* Placeholder Text
+* Not sure what this route would be
