@@ -6,3 +6,6 @@ List of features needed for the MVP of Spartner.
 
 ## [Database Schema](https://github.com/Jubintgh/Robinhood_clone/wiki/Database-Schema)
 Database Schema of Spartner.
+
+## [User Stories](https://github.com/Jubintgh/Robinhood_clone/wiki/User-Stories)
+Descriptions of the expected user experience of Spartner.
