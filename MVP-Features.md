@@ -1,5 +1,5 @@
 ## Browse and search other users by location and ‘looking for’
-* Be able to like or dislike other fighters
+* Be able to like or dislike other users as well as view their profiles
 * Fighters and coaches show location (ie Portland, Oregon)
 * Shows the preference what the fighter is looking for (coaches or sparring / fighting partner)
 
