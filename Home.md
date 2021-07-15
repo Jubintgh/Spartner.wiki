@@ -1,4 +1,4 @@
-Welcome to the OKSpar wiki! This will be a clone of OKCupid!
+Welcome to the Spartner wiki! This will be a clone of OKCupid!
 
 
 ## [MVP Features](https://github.com/Jubintgh/Robinhood_clone/wiki/MVP-Features)
