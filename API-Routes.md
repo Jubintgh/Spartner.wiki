@@ -14,6 +14,7 @@
 
 ## Answers
 
+> * GET /api/answers/:userid - gets the answers record for the corresponding user
 > * POST /api/answers/:userid - creates a new record of answers corresponding with the user
 > * PUT /api/answers/:userid - updates a new record of answers corresponding with the user
 
