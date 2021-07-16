@@ -7,5 +7,12 @@
 
 ## likes
 
-> * POST /api/likes/:userid - returns
-> * GET  /api/ 
+> * POST /api/likes - adds a like relationship that goes from the liker to the liked 
+> * GET  /api/likes/likes-you/:userid - gets all people that like you
+> * GET  /api/likes/you-like/:userid  - gets all people that you like
+> * DELETE /api/likes/:userid - deletes the record/s that have the user id
+
+## Answers
+
+> * POST /api/answers/:userid
+> * PUT /api/answers/:userid
