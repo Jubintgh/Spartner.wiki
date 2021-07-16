@@ -1,4 +1,4 @@
-![Database Schema](https://user-images.githubusercontent.com/78562233/125974597-422773a6-9c0e-4344-b698-0764d7edd3ce.png)
+![Database Schema](https://user-images.githubusercontent.com/78562233/125979996-664f2a77-90eb-4648-9f40-f62058293c15.png)
 
 
 ## `users`
@@ -86,5 +86,6 @@
 | user_id            | integer   | not null, primary key     |
 | availability       | string    | not null                  |
 | in_person          | boolean   | not null                  |
+| rate               | integer   | not null                  |
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
