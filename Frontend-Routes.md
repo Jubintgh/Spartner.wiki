@@ -1,3 +1,5 @@
+# User-facing routes
+
 > * `/login` 
 > * `/signup`
 > * `/users/:username` - View a user's profile
