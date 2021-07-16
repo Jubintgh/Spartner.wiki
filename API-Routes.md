@@ -5,8 +5,6 @@
 > * PATCH /api/users/:username - updates user profile if username matches current user's username 
 > * POST /api/users - sign up for Spartner
 
-## l
-
 ## likes
 
 > * POST /api/likes - adds a like relationship that goes from the liker to the liked 
