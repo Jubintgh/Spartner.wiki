@@ -5,6 +5,8 @@
 > * PATCH /api/users/:username - updates user profile if username matches current user's username 
 > * POST /api/users - sign up for Spartner
 
+## l
+
 ## likes
 
 > * POST /api/likes - adds a like relationship that goes from the liker to the liked 
@@ -16,3 +18,13 @@
 
 > * POST /api/answers/:userid
 > * PUT /api/answers/:userid
+
+## Coaching-Preferences
+
+> * GET /api/preference/:userid
+> * POST /api/preference/:userid
+
+## Disciplines
+
+> * POST /api/disciplines/:userid
+> * DELETE /api/disciplines/:userid
