@@ -21,6 +21,11 @@
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
+* `id` references `coaching_preferences.user_id`
+* `id` references `likes.user_1_id`
+* `id` references `likes.user_2_id`
+* `id` references `user_disciplines.user_id`
+
 ## `answers`
 
 |  column name       | data type | details                   |
@@ -82,9 +87,6 @@
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
 
-* 'answers.user_id' references 'users'.'id'
-* 'users.id' references 'coaching_preferences.user_id'
-* 'users.id' references 'likes.user_1_id'
-* 'users.id' references 'likes.user_2_id'
-* 'users.id' references 'user_disciplines.user_id'
+
+
 * 'disciplines.id' references 'user_disciplines.discipline_id'
