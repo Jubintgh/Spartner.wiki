@@ -45,6 +45,12 @@
 >>> * I will be shown the details of one user at a time, from highest compatibility to lowest compatibility, with the pre-set account class I am looking for
 >>> * I will be given the opportunity to like or pass on a user with the potential for a future match through two buttons 
 
+> * As a logged in user, depending on my account class and user preferences 
+>> * While on the discover page
+>>> * If "looking for" another fighter as a fighter, the users shown on the discover page will have this certain account class
+>>> * If "looking for" a fighter as a coach,  the users shown on the discover page will have this certain account class
+>>> * If "looking for" a coach as a fighter,  the users shown on the discover page will have this certain account class
+
 # Likes/Matches
 > * As a logged in user, I want to be able to view all of the users whose profiles I have liked 
 >> * After clicking the Likes button on the Navigation Bar 
@@ -53,7 +59,7 @@
 >>> * I can click on the profile of any of my liked users and be directed to their Spartner profile 
 
 > * As a logged in user, I want to be able to view all of the users whose profiles I have matched with
->> * After clicking the Likes button on the Navigation Bar 
+>> * After clicking the Matches button on the Navigation Bar 
 >>> * I will be redirected to page containing all of my matched users
 >>> * I can view the cards of all matched users and percent compatibility 
 >>> * I can click on the profile of any of my matches and be directed to their Spartner profile 
