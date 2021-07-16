@@ -45,7 +45,7 @@
 >>> * I will be shown the details of one user at a time, from highest compatibility to lowest compatibility, with the pre-set account class I am looking for
 >>> * I will be given the opportunity to like or pass on a user with the potential for a future match through two buttons 
 
-> * As a logged in user, depending on my account class and user preferences 
+> * As a logged in user, depending on my account class and user preferences, I can view specific user's "About Me" details 
 >> * While on the discover page
 >>> * If "looking for" another fighter as a fighter, the users shown on the discover page will have this certain account class
 >>> * If "looking for" a fighter as a coach,  the users shown on the discover page will have this certain account class
