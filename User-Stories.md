@@ -29,16 +29,33 @@
 >>> * I can logout and be redirected to the splash page. 
 
 # Preferences
-> * As a logged in user, I want to be able to diversify my preferences 
+> * As a logged in user, I want to be able to diversify my preferences through a questionnaire. 
+>> * When setting up my account 
+>>> * I will be prompted with multiple questions to best ascertain my personality, compatibility, and purpose for utilizing Spartner. 
 > * As a logged in user, I want to be able to set my account class as a coach, fighter, or both. 
-> * As a logged in user, I want to be able to edit questionnaire answers at any point on my profile 
+>> * While on my profile page or after clicking the preferences tab in the navigation bar 
+>>> * I will have the ability to designate my account as a coach and/or fighter
+> * As a logged in user, I want to be able to edit questionnaire answers at any point on my profile.
+>> * While on my profile page or after clicking the preferences tab in the navigation bar 
+>>> * I will have access to my previous answers as well as the ability to change my preferences how I see fit 
 
+# Discover 
+> * As a logged in user, I will be prompted with a constant stream of other user's profiles where I can view their "About Me" details
+>> * While on the discover page
+>>> * I will be shown the details of one user at a time, from highest compatibility to lowest compatibility, with the pre-set account class I am looking for
+>>> * I will be given the opportunity to like or pass on a user with the potential for a future match through two buttons 
 
-# Matches
+# Likes/Matches
 > * As a logged in user, I want to be able to view all of the users whose profiles I have liked 
->> * I can click on the profile of any of my liked users and be directed to their Spartner profile 
+>> * After clicking the Likes button on the Navigation Bar 
+>>> * I will be redirected to page containing all of my liked users
+>>> * I can view the cards of all liked users and percent compatibility 
+>>> * I can click on the profile of any of my liked users and be directed to their Spartner profile 
 
 > * As a logged in user, I want to be able to view all of the users whose profiles I have matched with
->> * I can click on the profile of any of my matches and be directed to their Spartner profile 
+>> * After clicking the Likes button on the Navigation Bar 
+>>> * I will be redirected to page containing all of my matched users
+>>> * I can view the cards of all matched users and percent compatibility 
+>>> * I can click on the profile of any of my matches and be directed to their Spartner profile 
  
 
