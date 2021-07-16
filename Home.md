@@ -9,3 +9,10 @@ Database Schema of Spartner.
 
 ## [User Stories](https://github.com/Jubintgh/Robinhood_clone/wiki/User-Stories)
 Descriptions of the expected user experience of Spartner.
+
+## [Frontend Routes](https://github.com/Jubintgh/Spartner/wiki/Frontend-Routes)
+Descriptions of the expected user experience of Spartner.
+
+## [API Routes](https://github.com/Jubintgh/Spartner/wiki/API-Routes)
+Descriptions of the expected user experience of Spartner.
+
