@@ -14,7 +14,7 @@
 | age            | int       | not null                  |
 | about          | textarea  | not null                  |
 | location       | string    | not null                  |
-| gender         | string    | not null                  |
+| gender         | string(10)| not null                  |
 | coach          | boolean   | not null                  |
 | fighter        | boolean   | not null                  |
 | img_url        | string    | not null                  |
@@ -23,60 +23,75 @@
 
 ## `answers`
 
-|  column name   | data type | details                   |
-|----------------|-----------|---------------------------|
-| id             | integer   | not null, primary key     |
-| courseId       | integer   | not null                  |
-| groupId        | integer   | not null                  |
-| ruleset        | string(35)|                           |
-| startTime      | datetime  | not null                  |
-| holes           | numeric  | not null                  |
-| created_at     | datetime  | not null                  |
-| updated-at     | datetime  | not null                  |
+|  column name       | data type | details                   |
+|--------------------|-----------|---------------------------|
+| user_id            | integer   | not null, primary key     |
+| weight_class       | string(20)| not null                  |
+| reach              | integer   | not null                  |
+| professional_level | string(15)| not null                  |
+| current_record     | string    | not null                  |
+| previous_titles    | string    | nullable                  |
+| fav_rocky_fighter  | string    | nullable                  |
+| walkout_song       | string    | nullable                  |
+| vaccinated         | boolean   | nullable                  |
+| nickname           | string    | nullable                  |
+| religion           | string    | nullable                  |
+| offspring          | string    | nullable                  |
+| pets               | string    | nullable                  |
+| created_at         | datetime  | not null                  |
+| updated-at         | datetime  | not null                  |
+
+## `likes`
+
+|  column name       | data type | details                   |
+|--------------------|-----------|---------------------------|
+| id.                | integer   | not null, primary key     |
+| user_1_id          | integer   | not null, foreign key     |
+| user_2_id          | integer   | not null, foreign key     |
+| display            | boolean   | not null, default=true    |
+| created_at         | datetime  | not null                  |
+| updated-at         | datetime  | not null                  |
+
+## `user_disciplines`
+
+|  column name       | data type | details                   |
+|--------------------|-----------|---------------------------|
+| user_id            | integer   | not null, primary key     |
+| discipline_id      | integer   | not null, foreign key     |
+| created_at         | datetime  | not null                  |
+| updated-at         | datetime  | not null                  |
+
+## `disciplines`
+
+|  column name       | data type | details                   |
+|--------------------|-----------|---------------------------|
+| id                 | integer   | not null, primary key     |
+| discipline_name    | string    | not null                  |
+| created_at         | datetime  | not null                  |
+| updated-at         | datetime  | not null                  |
+
+## `coaching_preferences`
+
+|  column name       | data type | details                   |
+|--------------------|-----------|---------------------------|
+| user_id            | integer   | not null, primary key     |
+| availability       | string    | not null                  |
+| in_person          | boolean   | not null                  |
+| created_at         | datetime  | not null                  |
+| updated-at         | datetime  | not null                  |
 
 * 'groupId' references the group table
 * 'courseId' references the course table
 
-
-// Creating tables
-Table users {
-  id int [pk, increment] // auto-increment
-  first_name varchar(30)
-  last_name varchar(30)
-  username varchar(50, unique)
-  email varchar(50, unique)
-  hashed_password varchar
-  age integer
-  location varchar
-  gender varchar
-  coach boolean
-  fighter boolean
-  img_url varchar
-  created_at timestamp
-  updated_at timestamp
-}
-
-Table answers {
-  user_id integer
-  weight_class varchar(20)
-  reach integer
-  professional_level varchar(15)
-  current_record varchar(default 0-0-0)
-  previous_titles varchar (nullable)
-  fav_rocky_fighter varchar (nullable)
-  walkout_song varchar (nullable)
-  vaccinated boolean
-  nickname varchar (nullable)
-  religion varchar (nullable)
-  offspring varchar (nullable)
-  pets varchar (nullable)
-  created_at timestamp
-  updated_at timestamp
-}
+Ref: "answers"."user_id" < "users"."id"
+Ref: "users"."id" - "coaching_preferences"."user_id"
+Ref: "users"."id" > "likes"."user_1_id"
+Ref: "users"."id" > "likes"."user_2_id"
+Ref: "users"."id" < "user_disciplines"."user_id"
+Ref: "disciplines"."id" < "user_disciplines"."discipline_id"
 
 Table disciplines {
   id int [pk, increment] // auto-increment
-
   discipline_name varchar
   created_at timestamp
   updated_at timestamp
