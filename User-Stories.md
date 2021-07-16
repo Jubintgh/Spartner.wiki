@@ -26,4 +26,4 @@
 ## Log Out
 > * As a logged in user, I want to log out via a logout button on the navigation bar.
 >> * While on any page on the site
->>> * I can logout and be redirected to the home page for the most recent stories.
+>>> * I can logout and be redirected to the splash page. 
