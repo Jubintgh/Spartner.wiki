@@ -77,6 +77,8 @@
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
 
+* `id` references `user_disciplines.discipline_id`
+
 ## `coaching_preferences`
 
 |  column name       | data type | details                   |
@@ -86,7 +88,3 @@
 | in_person          | boolean   | not null                  |
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
-
-
-
-* 'disciplines.id' references 'user_disciplines.discipline_id'
