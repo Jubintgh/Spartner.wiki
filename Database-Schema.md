@@ -80,47 +80,9 @@
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
 
-* 'groupId' references the group table
-* 'courseId' references the course table
-
-Ref: "answers"."user_id" < "users"."id"
-Ref: "users"."id" - "coaching_preferences"."user_id"
-Ref: "users"."id" > "likes"."user_1_id"
-Ref: "users"."id" > "likes"."user_2_id"
-Ref: "users"."id" < "user_disciplines"."user_id"
-Ref: "disciplines"."id" < "user_disciplines"."discipline_id"
-
-Table disciplines {
-  id int [pk, increment] // auto-increment
-  discipline_name varchar
-  created_at timestamp
-  updated_at timestamp
-}
-
-Table coaching_preferences {
-  user_id integer
-  availability varchar
-  in_person boolean
-  created_at timestamp
-  updated_at timestamp
-}
-
-Table likes {
-  id int [pk, increment] // auto-increment
-  user_1_id integer (foreign key)
-  user_2_id integer (foreign key)
-  display boolean (default true)
-}
-
-Table user_disciplines {
-  user_id int
-  discipline_id int
-}
-
-
-Ref: "answers"."user_id" < "users"."id"
-Ref: "users"."id" - "coaching_preferences"."user_id"
-Ref: "users"."id" > "likes"."user_1_id"
-Ref: "users"."id" > "likes"."user_2_id"
-Ref: "users"."id" < "user_disciplines"."user_id"
-Ref: "disciplines"."id" < "user_disciplines"."discipline_id"
+* 'answers.user_id' references 'users'.'id'
+* 'users.id' references 'coaching_preferences.user_id'
+* 'users.id' references 'likes.user_1_id'
+* 'users.id' references 'likes.user_2_id'
+* 'users.id' references 'user_disciplines.user_id'
+* 'disciplines.id' references 'user_disciplines.discipline_id'
