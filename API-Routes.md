@@ -17,11 +17,6 @@
 > * POST /api/answers/:userid
 > * PUT /api/answers/:userid
 
-## Coaching-Preferences
-
-> * GET /api/preference/:userid
-> * POST /api/preference/:userid
-
 ## Disciplines
 
 > * POST /api/disciplines/:userid
