@@ -27,3 +27,18 @@
 > * As a logged in user, I want to log out via a logout button on the navigation bar.
 >> * While on any page on the site
 >>> * I can logout and be redirected to the splash page. 
+
+# Preferences
+> * As a logged in user, I want to be able to diversify my preferences 
+> * As a logged in user, I want to be able to set my account class as a coach, fighter, or both. 
+> * As a logged in user, I want to be able to edit questionnaire answers at any point on my profile 
+
+
+# Matches
+> * As a logged in user, I want to be able to view all of the users whose profiles I have liked 
+>> * I can click on the profile of any of my liked users and be directed to their Spartner profile 
+
+> * As a logged in user, I want to be able to view all of the users whose profiles I have matched with
+>> * I can click on the profile of any of my matches and be directed to their Spartner profile 
+ 
+
