@@ -1,5 +1,4 @@
-![Database Schema](https://user-images.githubusercontent.com/78562233/125979996-664f2a77-90eb-4648-9f40-f62058293c15.png)
-
+![Database Schema](https://user-images.githubusercontent.com/78562233/125981907-b13efd84-d47d-4264-8670-c2e22d7c8c59.png)
 
 ## `users`
 
@@ -43,6 +42,9 @@
 | religion           | string    | nullable                  |
 | offspring          | string    | nullable                  |
 | pets               | string    | nullable                  |
+| availability       | string    | not null                  |
+| in_person          | boolean   | not null                  |
+| rate               | integer   | not null                  |
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
 
@@ -78,14 +80,3 @@
 | updated-at         | datetime  | not null                  |
 
 * `id` references `user_disciplines.discipline_id`
-
-## `coaching_preferences`
-
-|  column name       | data type | details                   |
-|--------------------|-----------|---------------------------|
-| user_id            | integer   | not null, primary key     |
-| availability       | string    | not null                  |
-| in_person          | boolean   | not null                  |
-| rate               | integer   | not null                  |
-| created_at         | datetime  | not null                  |
-| updated-at         | datetime  | not null                  |
