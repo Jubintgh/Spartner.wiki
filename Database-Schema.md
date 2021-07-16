@@ -41,6 +41,8 @@
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
 
+* 'user_id' references 'users.id'
+
 ## `likes`
 
 |  column name       | data type | details                   |
