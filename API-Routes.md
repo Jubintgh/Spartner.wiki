@@ -10,14 +10,15 @@
 > * POST /api/likes - adds a like relationship that goes from the liker to the liked 
 > * GET  /api/likes/likes-you/:userid - gets all people that like you
 > * GET  /api/likes/you-like/:userid  - gets all people that you like
-> * DELETE /api/likes/:userid - deletes the record/s that have the user id
+> * DELETE /api/likes/:userid - deletes the record/s with the corresponding user-id(other user)
 
 ## Answers
 
-> * POST /api/answers/:userid
-> * PUT /api/answers/:userid
+> * POST /api/answers/:userid - creates a new record of answers corresponding with the user
+> * PUT /api/answers/:userid - updates a new record of answers corresponding with the user
 
 ## Disciplines
 
-> * POST /api/disciplines/:userid
-> * DELETE /api/disciplines/:userid
+> * GET /api/disciplines/:userid - gets the discipline/s record of the corresponding user
+> * POST /api/disciplines/:userid - creates a new record of discipline/s corresponding with the user
+> * DELETE /api/disciplines/:userid - deletes a new record of discipline/s corresponding with the user
