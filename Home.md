@@ -10,8 +10,8 @@ Database Schema of Spartner.
 Descriptions of the expected user experience of Spartner.
 
 ## [Frontend Routes](https://github.com/Jubintgh/Spartner/wiki/Frontend-Routes)
-Descriptions of the expected user experience of Spartner.
+Frontend Routes of Spartner.
 
 ## [API Routes](https://github.com/Jubintgh/Spartner/wiki/API-Routes)
-Descriptions of the expected user experience of Spartner.
+API Routes of Spartner.
 
