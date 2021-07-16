@@ -6,22 +6,31 @@
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| username       | string    | not null, unique          |
-| email          | string    | not null, unique          |
+| first_name     | string(30)| not null                  |
+| last_name      | string(30)| not null                  |
+| username       | string(50)| not null, unique          |
+| email          | string(50)| not null, unique          |
 | hashedPassword | string    | not null                  |
+| age            | int       | not null                  |
+| about          | textarea  | not null                  |
+| location       | string    | not null                  |
+| gender         | string    | not null                  |
+| coach          | boolean   | not null                  |
+| fighter        | boolean   | not null                  |
+| img_url        | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
-## `round`
+## `answers`
 
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| courseId     | integer   | not null                  |
-| groupId   | integer   |       not null                    |
-| ruleset   | string(35)  |                           |
-| startTime  | datetime   |        not null                   |
-| holes      | numeric  | not null                  |
+| courseId       | integer   | not null                  |
+| groupId        | integer   | not null                  |
+| ruleset        | string(35)|                           |
+| startTime      | datetime  | not null                  |
+| holes           | numeric  | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
 
