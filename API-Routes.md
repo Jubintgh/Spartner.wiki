@@ -7,16 +7,17 @@
 
 ## likes
 
-> * POST /api/likes/:userid - adds a like relationship that goes from the liker to the liked 
-> * GET  /api/likes/likes-you/:userid - gets all people that like you
-> * GET  /api/likes/you-like/:userid  - gets all people that you like
-> * DELETE /api/likes/:userid - deletes the record/s with the corresponding user-id(other user)
+> * POST /api/likes - adds a like relationship that goes from the liker to the liked 
+> * GET  /api/likes - get all the matches
+//> * GET  /api/praisers - gets all people that have liked the user
+> * GET  /api/praised - gets all people that the user has liked
+> * DELETE /api/likes/:likeid - deletes the record/s with the corresponding user-id(other user)
 
 ## Answers
 
-> * GET /api/answers/:userid - gets the answers record for the corresponding user
-> * POST /api/answers/:userid - creates a new record of answers corresponding with the user
-> * PUT /api/answers/:userid - updates a new record of answers corresponding with the user
+> * GET /api/answers - gets the answers record for the corresponding user
+> * POST /api/answers - creates a new record of answers corresponding with the user
+> * PUT /api/answers - updates a new record of answers corresponding with the user
 
 ## Disciplines
 
