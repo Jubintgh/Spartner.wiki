@@ -1,4 +1,5 @@
-![Database Schema](https://user-images.githubusercontent.com/78562233/125981907-b13efd84-d47d-4264-8670-c2e22d7c8c59.png)
+![Database-Schema](https://user-images.githubusercontent.com/78562233/126185310-d75b72fd-185e-47e3-84e6-aa8b72c7e94d.png)
+
 
 ## `users`
 
@@ -11,11 +12,9 @@
 | email          | string(50)| not null, unique          |
 | hashedPassword | string    | not null                  |
 | age            | int       | not null                  |
-| about          | textarea  | not null                  |
 | location       | string    | not null                  |
-| gender         | string(10)| not null                  |
-| coach          | boolean   | not null                  |
-| fighter        | boolean   | not null                  |
+| gender         | integer.  | not null                  |
+| is_coach       | boolean   | not null                  |
 | img_url        | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
@@ -29,6 +28,7 @@
 |  column name       | data type | details                   |
 |--------------------|-----------|---------------------------|
 | user_id            | integer   | not null, primary key     |
+| about              | textarea  | not null                  |
 | weight_class       | string(20)| not null                  |
 | reach              | integer   | not null                  |
 | professional_level | string(15)| not null                  |
