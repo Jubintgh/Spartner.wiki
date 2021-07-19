@@ -15,13 +15,13 @@
 
 > * POST /api/likes - adds a like relationship that goes from the liker to the liked 
 > * GET  /api/likes/<int:id> - get all the matches
-> * GET  /api/likes/praisers - gets all people that have liked the user
-> * GET  /api/likes/praised - gets all people that the user has liked
+> * GET  /api/likes/<int:id>/praisers - gets all people that have liked the user
+> * GET  /api/likes/<int:id>/praised - gets all people that the user has liked
 > * DELETE /api/likes/<int:id> - deletes the record/s with the corresponding user-id(other user)
 
 ## Answers
 
-> * GET /api/answers - gets the answers record for the corresponding user
+> * GET /api/answers/<int:id> - gets the answers record for the corresponding user
 > * POST /api/answers - creates a new record of answers corresponding with the user
 > * PUT /api/answers - updates a new record of answers corresponding with the user
 
