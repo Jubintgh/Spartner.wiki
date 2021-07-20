@@ -1,4 +1,4 @@
-![Database-Schema](https://user-images.githubusercontent.com/78562233/126185310-d75b72fd-185e-47e3-84e6-aa8b72c7e94d.png)
+![Database-Schema](https://user-images.githubusercontent.com/78562233/126364334-ffaafa73-9bec-44f7-8368-2fe8130b71f0.png)
 
 
 ## `users`
@@ -21,7 +21,6 @@
 
 * `id` references `likes.user_1_id`
 * `id` references `likes.user_2_id`
-* `id` references `user_disciplines.user_id`
 
 ## `answers`
 
@@ -59,23 +58,4 @@
 | display            | boolean   | not null, default=true    |
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
-
-## `user_disciplines`
-
-|  column name       | data type | details                   |
-|--------------------|-----------|---------------------------|
-| user_id            | integer   | not null, primary key     |
-| discipline_id      | integer   | not null, foreign key     |
-| created_at         | datetime  | not null                  |
-| updated-at         | datetime  | not null                  |
-
-## `disciplines`
-
-|  column name       | data type | details                   |
-|--------------------|-----------|---------------------------|
-| id                 | integer   | not null, primary key     |
-| discipline_name    | string    | not null                  |
-| created_at         | datetime  | not null                  |
-| updated-at         | datetime  | not null                  |
-
-* `id` references `user_disciplines.discipline_id`
+`
