@@ -25,9 +25,3 @@
 > * GET /api/users/<int:id>/answers/- gets the answers record for the corresponding user
 > * POST /api/users/<int:id>/answers/ - creates a new record of answers corresponding with the user
 > * PUT /api/users/<int:id>/answers/ - updates a new record of answers corresponding with the user
-
-## Disciplines
-
-> * GET /api/disciplines/<int:id> - gets the discipline/s record of the corresponding user
-> * POST /api/disciplines - creates a new record of discipline/s corresponding with the user
-> * DELETE /api/disciplines/<int:id> - deletes a new record of discipline/s corresponding with the user
