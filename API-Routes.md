@@ -17,7 +17,7 @@
 > * GET  /api/users/<int:id>/likes/- get all the matches
 > * GET  /api/users/<int:id>/likes/praisers - gets all people that have liked the user
 > * GET  /api/users/<int:id>/likes/praised - gets all people that the user has liked
-> * DELETE /api/users/<int:id>/likes/ - deletes the record/s with the corresponding user-id(other user)
+> * DELETE /api/users/<int:id>/likes/<int:id> - deletes the record/s with the corresponding user-id(other user)
 
 ## Answers
 
