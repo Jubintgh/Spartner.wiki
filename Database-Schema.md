@@ -58,4 +58,4 @@
 | display            | boolean   | not null, default=true    |
 | created_at         | datetime  | not null                  |
 | updated-at         | datetime  | not null                  |
-`
+
