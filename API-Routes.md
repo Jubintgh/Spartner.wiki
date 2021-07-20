@@ -22,9 +22,9 @@
 
 ## Answers
 
-> * GET /api/answers/<int:id> - gets the answers record for the corresponding user
-> * POST /api/answers - creates a new record of answers corresponding with the user
-> * PUT /api/answers - updates a new record of answers corresponding with the user
+> * GET /api/users/<int:id>/answers/- gets the answers record for the corresponding user
+> * POST /api/users/<int:id>/answers/ - creates a new record of answers corresponding with the user
+> * PUT /api/users/<int:id>/answers/ - updates a new record of answers corresponding with the user
 
 ## Disciplines
 
