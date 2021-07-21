@@ -14,11 +14,11 @@
 ## likes
 
 
-> * GET  /api/users/<int:id>/likes/- get all the matches
-> * GET  /api/users/<int:id>/likes/praisers - gets all people that have liked the user
-> * GET  /api/users/<int:id>/likes/praised - gets all people that the user has liked
-> * POST /api/users/<int:id>/likes/<int:id> - adds a like relationship that goes from the liker to the liked 
-> * DELETE /api/users/<int:id>/likes/<int:id> - deletes the record/s with the corresponding user-id(other user)
+> * GET  /api/users/<int:id>/matches/- get all the matches
+> * GET  /api/users/<int:id>/<int:id>/liked - gets all people that have liked the user
+> * GET  /api/users/<int:id>/likes/ - gets all people that the user has liked
+> * POST /api/users/<int:id>/<int:id>/like - adds a like relationship that goes from the liker to the liked 
+> * DELETE /api/users/<int:id>/like - deletes the like record of current user with the corresponding user-id(other user)
 
 ## Answers
 
