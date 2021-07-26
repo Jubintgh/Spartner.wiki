@@ -1,4 +1,4 @@
-![Database-Schema](https://dbdiagram.io/d/60ff33d828da596eb54e49ac)
+![Database-Schema](https://user-images.githubusercontent.com/78562233/126364334-ffaafa73-9bec-44f7-8368-2fe8130b71f0.png)
 
 
 ## `users`
